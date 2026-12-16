@@ -1,0 +1,199 @@
+{
+  "brand": {
+    "couple": "Ankan & Piu",
+    "monogram": "A & P"
+  },
+  "card": {
+    "auspicious": "|| Sri Sri Prajapataye Namah ||",
+    "inviteHeader": "Shubho Bibaho Invitation",
+    "subHeader": "Together with their families",
+    "groom": "Ankan Pal",
+    "groomParents": "S/o Sanat Pal & Jharna Pal • Hooghly",
+    "and": "&",
+    "bride": "Piu Manna",
+    "brideParents": "D/o Rabin Manna & Mousumi Manna • Hooghly",
+    "tagline": "Two hearts, four seasons of memories, one timeless promise.",
+    "tapPrompt": "Tap to Open Invitation",
+    "tapSub": "Unfold the card & awaken the wedding melody",
+    "sealText": "OPEN"
+  },
+  "nav": {
+    "home": "Home",
+    "families": "Families",
+    "promise": "First Promise",
+    "outing": "First Outing",
+    "homeVisit": "First Home Visit",
+    "eternalGlance": "One Glance",
+    "journey": "Our Journey",
+    "ceremonies": "Ceremonies",
+    "rsvp": "RSVP & Blessings",
+    "replayCard": "Replay Card",
+    "langSwitchLabel": "বাংলা"
+  },
+  "promise": {
+    "eyebrow": "Sacred Bond",
+    "badge": "First Promise",
+    "title": "Making the First Promise",
+    "quote": "Before the wedding bells, before the garlands and sindoor — there were two hands intertwined with sacred red threads and a quiet promise to stand by each other forever.",
+    "caption": "Ankan & Piu • Hand in hand, heart to heart"
+  },
+  "outing": {
+    "eyebrow": "Cherished Day Out",
+    "badge": "27 Jun 2024",
+    "title": "Prothom Ghurte Jaowa (Our First Outing)",
+    "quote": "Stepping out together for the first time, sharing sweet smiles and carefree moments — an afternoon that turned into one of our most treasured memories.",
+    "caption": "Ankan & Piu • June 27, 2024"
+  },
+  "homeVisit": {
+    "eyebrow": "Warm Welcome",
+    "badge": "28 Jul 2025",
+    "title": "First Visit to Our Home",
+    "quote": "The day she first stepped into our home — bringing shy smiles, warmth, and the quiet feeling that our house had found its missing heart.",
+    "caption": "Ankan & Piu • July 28, 2025"
+  },
+  "eternalGlance": {
+    "eyebrow": "Soulful Gaze",
+    "badge": "23 Jan 2026",
+    "title": "Where Every Sulk Melts Away",
+    "quote": "One look into each other’s eyes and every little anger, misunderstanding, or silent complaint vanishes — leaving only calm, warmth, and love.",
+    "caption": "Ankan & Piu • January 23, 2026"
+  },
+  "families": {
+    "eyebrow": "With Warm Blessings",
+    "title": "Bride & Groom Families",
+    "subtitle": "United by love and guided by the blessings of both families from Hooghly.",
+    "groomBadge": "Groom’s Family",
+    "brideBadge": "Bride’s Family",
+    "fatherLabel": "Father",
+    "motherLabel": "Mother",
+    "sisterLabel": "Sister",
+    "addressLabel": "Address",
+    "viewAddressMap": "View Residence on Maps"
+  },
+  "hero": {
+    "invocation": "Shubho Bibaho • Auspicious Union",
+    "headline": "We Are Getting Married",
+    "groom": "Ankan Pal",
+    "bride": "Piu Manna",
+    "dateDisplay": "14 February 2027 • West Bengal",
+    "quote": "From stolen glances in autumn light to walking hand in hand towards our forever — join us as we begin our greatest chapter.",
+    "countdownTitle": "Counting Down To Forever",
+    "days": "Days",
+    "hours": "Hours",
+    "minutes": "Minutes",
+    "seconds": "Seconds",
+    "ctaEvents": "View Ceremonies",
+    "ctaRsvp": "Send Blessings & RSVP"
+  },
+  "journey": {
+    "eyebrow": "2023 — 2026",
+    "title": "Our Journey Together",
+    "subtitle": "Every year added a brighter hue to our story — from festive afternoons in Bhawanipur to the promise of forever.",
+    "filterAll": "All Chapters",
+    "photoCount_one": "{{count}} Memory",
+    "photoCount_other": "{{count}} Memories",
+    "openLightbox": "View photo",
+    "chapters": {
+      "2023": {
+        "title": "Where Our Story Began",
+        "caption": "An October afternoon in Bhawanipur, draped in festive crimson and shy smiles — the beginning of everything beautiful."
+      },
+      "2024": {
+        "title": "Springtide & Promises",
+        "caption": "Saraswati Puja and Valentine’s Day entwined — golden sunlight, mehendi on her hands, and a bond growing deeper."
+      },
+      "2025": {
+        "title": "Draped in Celebration",
+        "caption": "Another February of laughter, crimson silk, and quiet certainty that home was always wherever we stood together."
+      },
+      "2026": {
+        "title": "Ready for Forever",
+        "caption": "Four years of growing side by side, turning a cherished love story into an eternal Bengali wedding tale."
+      }
+    }
+  },
+  "events": {
+    "eyebrow": "Sacred Celebrations",
+    "title": "Wedding Itinerary",
+    "subtitle": "Your gracious presence and heartfelt blessings will make every ritual truly luminous.",
+    "viewMap": "View on Google Maps",
+    "dressCodeLabel": "Attire",
+    "items": {
+      "gayeHolud": {
+        "name": "Gaye Holud & Ashirbaad",
+        "bengaliTag": "গায়ে হলুদ ও আশীর্বাদ",
+        "date": "Saturday, 13 February 2027",
+        "time": "10:30 AM Onwards",
+        "venue": "Pal & Manna Residence Courtyard, Bhawanipur, Kolkata",
+        "dressCode": "Shades of Haldi Yellow, Marigold & White",
+        "description": "Turmeric blessings, Shankha-Uludhwani, joyful songs, and festive morning warmth."
+      },
+      "biye": {
+        "name": "Shubho Bibaho (Wedding Ceremony)",
+        "bengaliTag": "শুভ বিবাহ ও মালাবদল",
+        "date": "Sunday, 14 February 2027",
+        "time": "7:30 PM (Godhuli Lagna)",
+        "venue": "Rajbari Heritage Banquet, Kolkata, West Bengal",
+        "dressCode": "Traditional Bengali Ethnic • Crimson & Gold",
+        "description": "Subho Drishti, Mala Badal, Saat Paak, and Sindoor Daan beneath the floral Chhadnatala."
+      },
+      "bouBhat": {
+        "name": "Bou Bhat & Reception Feast",
+        "bengaliTag": "বৌভাত ও প্রীতিভোজ",
+        "date": "Tuesday, 16 February 2027",
+        "time": "7:00 PM Onwards",
+        "venue": "Shantiniketan Mahal Lawns, Howrah, West Bengal",
+        "dressCode": "Festive Silk, Banarasi & Indo-Western",
+        "description": "An evening of music, warm conversations, and a grand traditional Bengali feast celebrating the newlyweds."
+      }
+    }
+  },
+  "rsvp": {
+    "eyebrow": "Be Part of Our Joy",
+    "title": "RSVP & Blessings",
+    "subtitle": "Please let us know if you will grace us with your presence, or leave a warm blessing for Ankan & Piu.",
+    "form": {
+      "nameLabel": "Your Full Name *",
+      "namePlaceholder": "e.g. Arindam & Family",
+      "contactLabel": "Phone or WhatsApp (Optional)",
+      "contactPlaceholder": "+91 98XXX XXXXX",
+      "attendingLabel": "Will you be attending?",
+      "attendingYes": "Joyfully Attending",
+      "attendingNo": "Sending Blessings from Afar",
+      "guestsLabel": "Number of Guests",
+      "eventsLabel": "Ceremonies You Plan to Join",
+      "messageLabel": "Blessings & Wishes for Ankan & Piu",
+      "messagePlaceholder": "Write your heartfelt wishes here...",
+      "submit": "Send RSVP & Blessings",
+      "submitting": "Sending...",
+      "successTitle": "Dhanyabaad! Your blessing has been received.",
+      "successDesc": "We cannot wait to celebrate this auspicious occasion with you.",
+      "errorName": "Please enter your name before submitting."
+    },
+    "wall": {
+      "title": "Wall of Blessings",
+      "empty": "Be the first to leave a heartfelt blessing for Ankan & Piu.",
+      "attendingBadge": "Attending",
+      "blessingBadge": "Blessings",
+      "guestCount_one": "{{count}} Guest",
+      "guestCount_other": "{{count}} Guests"
+    }
+  },
+  "music": {
+    "playing": "Playing",
+    "paused": "Paused",
+    "muted": "Muted",
+    "play": "Play music",
+    "pause": "Pause music",
+    "mute": "Mute music",
+    "unmute": "Unmute music",
+    "track": "Wedding Melody",
+    "youtubeLink": "Open on YouTube"
+  },
+  "footer": {
+    "blessing": "With love, gratitude, and warm regards from the Pal & Manna families.",
+    "closing": "Ankan ♥ Piu • Forever Starts Now",
+    "replay": "Re-open Invitation Card",
+    "manageDb": "Manage Wedding Database"
+  }
+}

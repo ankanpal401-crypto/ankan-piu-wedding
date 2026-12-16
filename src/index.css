@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --sindoor-deep: #5e0410;
+    --sindoor: #8b0016;
+    --benarasi: #a40e26;
+    --tussar: #fdf6e7;
+    --tussar-warm: #f8ebd2;
+    --zari: #d4af37;
+    --zari-dark: #9c740c;
+    --holud: #e59400;
+    --paan-pata: #1b5e3a;
+  }
+
+  html {
+    scroll-behavior: smooth;
+    background-color: #fdf6e7;
+    color: #3a0910;
+    overflow-x: hidden;
+  }
+
+  body {
+    font-family: 'Plus Jakarta Sans', 'Hind Siliguri', sans-serif;
+    overflow-x: hidden;
+  }
+
+  html[lang='bn'] body {
+    font-family: 'Hind Siliguri', 'Noto Serif Bengali', sans-serif;
+  }
+}
+
+.font-display {
+  font-family: 'Playfair Display', 'Noto Serif Bengali', serif;
+}
+
+.font-crest {
+  font-family: 'Cinzel', 'Noto Serif Bengali', serif;
+}
+
+.font-serif-body {
+  font-family: 'Cormorant Garamond', 'Noto Serif Bengali', serif;
+}
+
+.font-bn {
+  font-family: 'Noto Serif Bengali', 'Hind Siliguri', sans-serif;
+}
+
+html[lang='bn'] .font-display,
+html[lang='bn'] .font-crest,
+html[lang='bn'] .font-serif-body {
+  font-family: 'Noto Serif Bengali', 'Hind Siliguri', serif;
+}
+
+/* Hand-painted Bengali Alpona rice-paste dot lattice */
+.bg-alpona-pattern {
+  background-image:
+    radial-gradient(circle at 2px 2px, rgba(164, 14, 38, 0.08) 1.5px, transparent 0),
+    radial-gradient(circle at 14px 14px, rgba(212, 175, 55, 0.16) 1.5px, transparent 0);
+  background-size: 28px 28px;
+}
+
+/* Rich Benarasi Crimson Silk */
+.bg-silk-texture {
+  background:
+    radial-gradient(circle at 20% 20%, rgba(212, 175, 55, 0.18), transparent 55%),
+    radial-gradient(circle at 80% 80%, rgba(229, 148, 0, 0.14), transparent 50%),
+    linear-gradient(145deg, #5e0410 0%, #8b0016 48%, #4d030c 100%);
+}
+
+/* Banarasi Zari Mandir Paar (Temple border) */
+.bg-banarasi-paar {
+  background-color: #8b0016;
+  background-image:
+    linear-gradient(135deg, #d4af37 25%, transparent 25%),
+    linear-gradient(225deg, #d4af37 25%, transparent 25%);
+  background-position: 0 0, 0 0;
+  background-size: 16px 16px;
+}
+
+/* Traditional Biye-r Piri double crimson & gold frame */
+.biye-piri-frame {
+  border: 2px solid #a40e26;
+  box-shadow:
+    inset 0 0 0 3px #fdf6e7,
+    inset 0 0 0 4.5px #d4af37,
+    0 10px 26px rgba(94, 4, 16, 0.1);
+}
+
+.gold-shimmer-text {
+  background: linear-gradient(110deg, #e5c158 0%, #fff6d6 35%, #d4af37 60%, #fff2be 80%, #c59b27 100%);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: shimmer 6s linear infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: 0% center;
+  }
+  100% {
+    background-position: 200% center;
+  }
+}
+
+.perspective-1500 {
+  perspective: 1800px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
