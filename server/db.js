@@ -7,7 +7,8 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const ROOT_DIR = path.resolve(__dirname, '..');
 const DATA_DIR = path.join(__dirname, 'data');
-const DB_PATH = path.join(DATA_DIR, 'wedding.db');
+const DB_PATH = process.env.DB_PATH ? path.resolve(process.env.DB_PATH) : path.join(DATA_DIR, 'wedding.db');
+const DB_DIR = path.dirname(DB_PATH);
 const SCHEMA_PATH = path.join(__dirname, 'schema.sql');
 const LEGACY_RSVP_FILE = path.join(DATA_DIR, 'rsvps.json');
 const PUBLIC_DIR = path.join(ROOT_DIR, 'public');
@@ -22,8 +23,8 @@ let dbInstance = null;
 export function getDb() {
   if (dbInstance) return dbInstance;
 
-  if (!fs.existsSync(DATA_DIR)) {
-    fs.mkdirSync(DATA_DIR, { recursive: true });
+  if (!fs.existsSync(DB_DIR)) {
+    fs.mkdirSync(DB_DIR, { recursive: true });
   }
 
   const db = new DatabaseSync(DB_PATH);
